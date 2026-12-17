@@ -1,0 +1,6 @@
+2026-12-01 09:14:02 INFO [payment-service] Payment gateway initialized successfully.
+2026-12-01 09:15:11 WARN [payment-service] Redis cache response took 480ms (threshold: 300ms).
+2026-12-01 09:15:45 ERROR [payment-service] ERR_REDIS_TIMEOUT_504: Connection timed out after 5000ms while locking order #4821.
+2026-12-01 09:16:02 INFO [payment-service] Retrying payment lock for order #4821 (attempt 1 of 3).
+2026-12-01 09:16:07 ERROR [payment-service] ERR_REDIS_TIMEOUT_504: Max retries exceeded for order #4821. Transaction aborted.
+2026-12-01 09:18:20 ERROR [payment-service] ERR_DB_POOL_EXHAUSTED: Unable to acquire PostgreSQL connection within 3000ms.
